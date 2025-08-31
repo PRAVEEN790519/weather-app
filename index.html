@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="weather-card">
+            <h1>Weather App</h1>
+            
+            <div class="search-section">
+                <input type="text" id="cityInput" placeholder="Enter Indian city name..." maxlength="50">
+                <button id="getWeatherBtn">Get Weather</button>
+            </div>
+            
+            <div class="location-section">
+                <button id="useLocationBtn">Use My Location</button>
+            </div>
+            
+            <div class="weather-display" id="weatherDisplay" style="display: none;">
+                <div class="city-name" id="cityName"></div>
+                <div class="temperature" id="temperature"></div>
+                <div class="weather-description" id="weatherDescription"></div>
+            </div>
+            
+            <div class="error-message" id="errorMessage" style="display: none;"></div>
+            
+            <div class="loading" id="loading" style="display: none;">
+                <div class="spinner"></div>
+                <p>Loading weather data...</p>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html> 
